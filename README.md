@@ -21,9 +21,12 @@ I build modern, scalable, and user-friendly web applications with a focus on cle
   <a href="https://instagram.com/a1sartaj">
     <img src="https://skillicons.dev/icons?i=instagram" width="40" alt="Instagram"/>
   </a>
-  <a href="https://www.youtube.com/c/a1sartaj">
-    <img src="https://skillicons.dev/icons?i=youtube" width="40" alt="YouTube"/>
-  </a>
+  <a href="https://www.youtube.com/c/a1sartaj" target="_blank">
+  <img src="https://cdn.simpleicons.org/youtube/FF0000"
+       width="40"
+       height="40"
+       alt="YouTube"/>
+</a>
   <a href="https://github.com/a1sartaj">
     <img src="https://skillicons.dev/icons?i=github" width="40" alt="GitHub"/>
   </a>
