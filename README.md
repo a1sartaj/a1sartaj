@@ -1,18 +1,57 @@
-<h1 align="center">Hi 👋, I'm Sartaj Alam</h1>
-<h3 align="center">A Full Stack developer with 1+ Years of experience.</h3>
+# 👋 Hi, I'm Sartaj Alam
 
-- 🔭 I’m currently working on [Digitalsdaddy](digitalsdaddy.com)
+### Full Stack Developer | React.js · Next.js · Node.js · TypeScript
 
-- 👨‍💻 All of my projects are available at [https://www.a1sartaj.in](https://www.a1sartaj.in)
+I build modern, scalable, and user-friendly web applications with a focus on clean architecture, performance, and great user experiences.
 
-- 📫 How to reach me **sartaj9806@gmail.com**
+- 💼 Currently working at [**Digitals Daddy**](https://www.digitalsdaddy.com/)
+- 🌐 Portfolio: [**a1sartaj.in**](https://www.a1sartaj.in/)
+- 📧 Email: [**sartaj9806@gmail.com**](mailto\:sartaj9806@gmail.com)
+- 💻 Passionate about building scalable full-stack applications and solving real-world problems.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/a1sartaj" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="a1sartaj" height="30" width="40" /></a>
-<a href="https://instagram.com/a1sartaj" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="a1sartaj" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/a1sartaj" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="a1sartaj" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+### 🌐 Connect With Me
+
+\<p align="left">   \<a href="[https://linkedin.com/in/a1sartaj](https://linkedin.com/in/a1sartaj)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="40" alt="LinkedIn"/>   \</a>   \<a href="[https://instagram.com/a1sartaj](https://instagram.com/a1sartaj)">     \<img src="[https://skillicons.dev/icons?i=instagram](https://skillicons.dev/icons?i=instagram)" width="40" alt="Instagram"/>   \</a>   \<a href="[https://www.youtube.com/c/a1sartaj](https://www.youtube.com/c/a1sartaj)">     \<img src="[https://skillicons.dev/icons?i=youtube](https://skillicons.dev/icons?i=youtube)" width="40" alt="YouTube"/>   \</a>   \<a href="[https://github.com/a1sartaj](https://github.com/a1sartaj)">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="40" alt="GitHub"/>   \</a> \</p>
+
+---
+
+### 🛠️ Tech Stack
+
+**Frontend Development**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux)" alt="Frontend Skills"/>
+\</p>
+
+**Backend Development**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb](https://skillicons.dev/icons?i=nodejs,express,mongodb)" alt="Backend Skills"/>
+\</p>
+
+**Tools & Platforms**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,postman,figma,vscode,vercel](https://skillicons.dev/icons?i=git,github,postman,figma,vscode,vercel)" alt="Tools"/>
+\</p>
+
+---
+
+### 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=a1sartaj&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=a1sartaj\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" height="165" alt="GitHub Stats"/>
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=a1sartaj&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=a1sartaj\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" alt="Top Languages"/>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=a1sartaj&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=a1sartaj\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>Building. Learning. Improving. One commit at a time. 🚀\</i>
+\</p>
